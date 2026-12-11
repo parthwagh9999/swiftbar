@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>SwiftBar</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <div class="app">
+    <div class="search-wrap">
+      <input class="input cmd-input" id="q" placeholder="Search tabs, b: bookmarks, h: history, c: closed, > actions, or math..." autofocus>
+      <button class="clear-search-btn hidden" id="clearSearchBtn" type="button" aria-label="Clear search">×</button>
+    </div>
+    <div class="res-list" id="results"></div>
+    <footer class="footer" style="flex-wrap:wrap;gap:6px">
+      <span><span class="kbd">↑↓</span> Nav · <span class="kbd">↵</span> Run · <span class="kbd">&gt;</span> Actions · Alt+K</span>
+      <div class="row" style="gap:4px">
+        <button class="btn btn-ghost btn-xs" id="clearMruBtn" title="Clear MRU history">Clear MRU</button>
+        <button class="btn btn-ghost btn-xs" id="resetPrefsBtn" title="Reset preferences">Reset</button>
+        <button class="btn btn-ghost btn-xs" id="themeBtn" title="Toggle theme">Theme</button>
+      </div>
+    </footer>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="../utils/safe_calc.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

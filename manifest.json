@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "SwiftBar \u2014 Quick Command Palette",
+  "version": "1.0.0",
+  "description": "Spotlight-style command palette to search tabs, bookmarks, history, actions, and inline math.",
+  "permissions": [
+    "tabs",
+    "bookmarks",
+    "history",
+    "sessions",
+    "storage",
+    "activeTab"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "SwiftBar (Alt+K)"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+K"
+      },
+      "description": "Open SwiftBar Command Palette"
+    }
+  }
+}
