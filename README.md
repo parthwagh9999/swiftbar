@@ -6,6 +6,16 @@
 
 ![SwiftBar Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Command Palette | 2. Inline Calculator |
+| :---: | :---: |
+| ![1. Command Palette](docs/01-overview.png)<br>_Zero-latency switcher showing open tabs & recent items._ | ![2. Inline Calculator](docs/02-action.png)<br>_Evaluates math expressions live right inside the search bar._ |
+
+| 3. Quick Browser Actions (>) | 4. Fuzzy Tab Search |
+| :---: | :---: |
+| ![3. Quick Browser Actions (>)](docs/03-controls.png)<br>_Type > to mute tabs, clear cache, reload, or copy URLs._ | ![4. Fuzzy Tab Search](docs/04-result.png)<br>_Keyboard-driven fuzzy match across tabs, bookmarks, and history._ |
+
 ## Overview
 Spotlight-style command palette to search tabs, bookmarks, history, actions, and inline math. Built using `Toolbar Action Popup, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -60,6 +70,10 @@ background.js
 manifest.json
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
